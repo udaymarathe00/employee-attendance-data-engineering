@@ -2,7 +2,7 @@
 
 An end-to-end data engineering project: raw HR exports are profiled and cleaned with **Python**, moved through **Azure Data Factory**, modelled as a **star schema in Azure SQL Database**, analysed with **SQL**, and reported in **Power BI**.
 
-![Overview page]<img width="2201" height="1238" alt="page1-overview" src="https://github.com/user-attachments/assets/87dc99c9-26c5-49b8-ac02-aa115e7b1167" />
+<img width="2201" height="1238" alt="page1-overview" src="https://github.com/user-attachments/assets/87dc99c9-26c5-49b8-ac02-aa115e7b1167" />
 
 
 
@@ -54,7 +54,7 @@ Power BI report  (3 pages)
 | 8. Visualization | Power BI | 3-page report |
 | 9. Validation | Python and SQL | `docs/validation_report.md` |
 
-![ADF pipeline]<img width="1920" height="855" alt="adf_pipeline1" src="https://github.com/user-attachments/assets/1aab2dfe-bc16-47a2-8dbe-17789655af43" />
+<img width="1920" height="855" alt="adf_pipeline1" src="https://github.com/user-attachments/assets/1aab2dfe-bc16-47a2-8dbe-17789655af43" />
 
 
 
@@ -189,7 +189,7 @@ An employee table with ratings, the 5 lowest attendance rates, daily late, absen
 | Broken references and invalid statuses | 0 |
 | Totals across CSV, SQL and Power BI | Identical (391 present, 42 late, 40 absent, 52 leave) |
 
-Details: [docs/validation_report.md](docs/validation_report.md)
+Details: [docs/validation_report.md](documents/validation_report.md)
 
 ---
 
