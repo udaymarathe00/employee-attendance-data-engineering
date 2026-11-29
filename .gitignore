@@ -1,0 +1,4 @@
+# Power BI cache / local files
+*.pbix.bak
+.DS_Store
+__pycache__/
