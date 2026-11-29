@@ -100,13 +100,13 @@ Coverage: 35 employees, 5 departments (Engineering, Sales, Finance, Operations, 
 | 5 | Text is trimmed, IDs and statuses are upper case, dates are `YYYY-MM-DD`, times are `HH:MM`. |
 | 6 | Records dated before the joining date are removed. |
 
-Full details: [docs/attendance_calculation.md](docs/attendance_calculation.md)
+Full details: [docs/attendance_calculation.md](documents/attendance_calculation.md)
 
 ---
 
 ## Data model
 
-![Star schema](docs/model_diagram.png)
+![Star schema](documents/model_diagram.png)
 
 | Table | Type | Grain |
 |---|---|---|
