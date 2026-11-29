@@ -1,0 +1,15 @@
+Loaded: employees=35, departments=5, attendance=525
+Rule 5: trimmed text, uppercased IDs/status, standardised dates and times
+Removed rows: invalid status=0, bad date=0, unknown employee=0
+Duplicates on (employee_id, attendance_date) removed: 0
+Rule 6: rows before joining date removed: 0
+Rule 1: missing employee-date records marked MISSING: 0
+Rule 4: check-in time set to NULL on 92 rows
+Validation passed: one record per employee per date, all references valid
+Saved: employees_clean=35, departments_clean=5, attendance_clean=525 rows
+Status counts after cleaning:
+attendance_status
+PRESENT    391
+LEAVE       52
+LATE        42
+ABSENT      40

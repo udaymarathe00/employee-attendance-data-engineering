@@ -1,0 +1,85 @@
+DATA QUALITY REPORT - Employee Attendance
+==================================================
+
+--- employees.csv ---
+Rows: 35   Columns: 4
+Column types:
+employee_id      str
+employee_name    str
+department_id    str
+joining_date     str
+Null counts:
+employee_id      0
+employee_name    0
+department_id    0
+joining_date     0
+Fully duplicated rows: 0
+
+--- departments.csv ---
+Rows: 5   Columns: 2
+Column types:
+department_id      str
+department_name    str
+Null counts:
+department_id      0
+department_name    0
+Fully duplicated rows: 0
+
+--- attendance.csv ---
+Rows: 525   Columns: 4
+Column types:
+employee_id          str
+attendance_date      str
+attendance_status    str
+check_in_time        str
+Null counts:
+employee_id          0
+attendance_date      0
+attendance_status    0
+check_in_time        0
+Fully duplicated rows: 0
+
+--- CHECK 1: duplicate keys ---
+Duplicate employee_id in employees: 0
+Duplicate department_id in departments: 0
+Duplicate (employee_id, attendance_date) in attendance: 0
+
+--- CHECK 2: broken references ---
+Employees with unknown department_id: 0
+Attendance rows with unknown employee_id: 0
+
+--- CHECK 3: status values ---
+attendance_status
+PRESENT    391
+LEAVE       52
+LATE        42
+ABSENT      40
+Invalid status rows: 0
+
+--- CHECK 4: dates ---
+Unparseable dates: 0
+Date range: 2026-05-01 to 2026-05-15
+Distinct dates: 15
+Rows by weekday (0=Mon ... 6=Sun):
+attendance_date
+0     70
+1     70
+2     70
+3     70
+4    105
+5     70
+6     70
+
+--- CHECK 5: missing records ---
+Expected rows (employees x dates): 525
+Actual rows: 525
+Missing employee-date combinations: 0
+
+--- CHECK 6: check-in time vs status ---
+check_in_time      09:00  09:10  09:25  09:45
+attendance_status                            
+ABSENT                12     10      8     10
+LATE                   8     13      8     13
+LEAVE                 16     11     13     12
+PRESENT               87    107     96    101
+Note: ABSENT and LEAVE rows still carry a check_in_time.
